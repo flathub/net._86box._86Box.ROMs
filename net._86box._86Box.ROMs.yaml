@@ -13,8 +13,8 @@ modules:
       - type: extra-data
         filename: 86Box-roms.tar.gz
         url: https://github.com/86Box/roms/archive/refs/tags/v6.0.tar.gz
-        sha256: 38fccaf4a7b48e581ccdfee2dc3cc0545e7d3a778bc25611e902a117eec571e6
-        size: 73424981
+        sha256: 5446867c9c0c04b2e07386a1b3e58e168f96aa5da7933ef725118910d1716e23
+        size: 70428870
         x-checker-data:
           type: anitya
           project-id: 268433
